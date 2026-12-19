@@ -48,4 +48,7 @@ used. All runtime JavaScript is plain readable source in `src/`.
 - `src/` — manifest template, content/background/shared JS, popup,
   Lumen/Folio new-tab pages and icons
 - `palette.css` — shared palette variables and paper texture sources
+- `design/icon.aseprite` — pixel-art icon source (24×24, 4 layers);
+  `src/icons/icon-48.png` and `src/icons/icon-96.png` are nearest-neighbour
+  exports at 2× and 4×
 - `LICENSE` — GPL-3.0-only license text

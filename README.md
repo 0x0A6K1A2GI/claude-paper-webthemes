@@ -19,7 +19,8 @@ Claude · 暖纸网页主题的 Firefox WebExtension：包含站点颜色主题�
 | `src/newtab.html` + `src/newtab-router.js` | 新标签页/主页路由：读取 `lumen.newtabTheme`，分发到 Lumen 或 Folio |
 | `src/newtab-lumen.{html,css,js}` | **Lumen** 样式：Nocturne / Gallery 明暗切换、动态星野 Canvas、天体仪轨道盘、Literata 大时钟、玻璃搜索框、常用站点与引语 |
 | `src/newtab-folio.{html,css,js}` | **Folio** 样式：暖纸编辑/植物标本版画风格，Day / Lamp 暖光明暗，日历印章、活版硬阴影卡片、植物标本卡与引语 |
-| `src/icons/` | 扩展与工具栏图标 |
+| `src/icons/` | 扩展与工具栏图标（像素风暖纸卷轴，48 / 96 PNG） |
+| `design/icon.aseprite` | 图标 Aseprite 源文件（24×24 像素画，图层 `paper` / `rods` / `details` / `tassel`，色板 14 色）；`design/icon-preview.png` 为 8× 预览 |
 | `build.py` | 生成 `dist/`（含 `generated/themes.js`、主题 CSS、manifest、XPI 包） |
 | `SOURCE_BUILD.md` | AMO 源码包构建说明 |
 | `dist/` | 构建产物（已 gitignore；运行构建后生成） |
